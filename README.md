@@ -1,4 +1,4 @@
-# Memora-Flashcads
+# Memora-Flashcards
 
 **Bem-vindo(a) ao Memora Flashcards  
 
