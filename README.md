@@ -1,11 +1,5 @@
 # Memora-Flashcads
 
-  Converter chat para PDF
-Converter chat para PDF
-Abrir este chat no Acrobat
-Conversa com o Gemini
-Faça uma descrição em 350 caracteres
-
 O Memora é seu laboratório pessoal de aprendizagem e memória. O app permite criar baralhos com flashcards tradicionais ou múltipla escolha para otimizar suas revisões. Ele integra um cronômetro Pomodoro personalizável para manter o foco e um painel de estatísticas com gráficos, XP e sistema de conquistas para acompanhar seu progresso.  
 HTML
 + 3
